@@ -106,7 +106,7 @@ This operation is used to delete existed Category object/entity
 
 | Operation Name    | Verb    | Uri               |
 |:------------------|:--------| ------------------|
-| deleteCategories  | DELETE  | /categories/<id>  |
+| deleteCategory    | DELETE  | /categories/<id>  |
 
 #### 1.4.2. DELETE Category Operation Response Parameters
 
