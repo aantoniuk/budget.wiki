@@ -11,7 +11,7 @@ This operation is used to retrieve the details of a Category object/entity
 |:-------------- |:------| ------------------|
 | getCategory    | GET   | /categories/<id>  |
 
-#### 1.1.2. GET Category Operation Response
+#### 1.1.2. GET Category Operation Response Parameters
 
 | Attribute           | Type                       | Notes                                  |
 |:--------------------|:---------------------------|:---------------------------------------|
@@ -40,7 +40,7 @@ This operation is used to retrieve a list of Category objects/entities
 |:-------------- |:------| ------------------|
 | getCategories  | GET   | /categories       |
 
-#### 1.2.2. QUERY Categories Operation Response
+#### 1.2.2. QUERY Categories Operation Response Parameters
 
 | Attribute           | Type                       | Notes                                  |
 |:--------------------|:---------------------------|:---------------------------------------|
@@ -58,5 +58,44 @@ This operation is used to retrieve a list of Category objects/entities
 |     "parentId":     | String                     | Required                               |
 |     "description":  | String                     | Optional                               |
 |   }]                |                            |                                        |
-| }}                   |                            |                                        |
+| }}                  |                            |                                        |
+
+### 1.3. CREATE Category Operation 
+
+#### 1.3.1. CREATE Category Operation Request
+This operation is used to create new Category object/entity
+
+| Operation Name    | Verb  | Uri               |
+|:------------------|:------| ------------------|
+| createCategories  | POST  | /categories       |
+
+#### 1.3.2. CREATE Category Operation Request Parameters
+
+| Attribute           | Type                       | Notes                                  |
+|:--------------------|:---------------------------|:---------------------------------------|
+| "category":{        | Category Item              | Required (1, 1)                        |
+|   "name":           | String                     | Required                               |
+|   "description":    | String                     | Optional                               |
+|   "parentId":       | String                     | Optional                               |
+|  }                  |                            |                                        |
+
+#### 1.3.3. CREATE Category Operation Response Parameters
+
+| Attribute           | Type                       | Notes                                  |
+|:--------------------|:---------------------------|:---------------------------------------|
+| "status":{          | String                     | Required                               |
+|   "reqStatus":      | String                     | Required: SUCCESS, ERROR or WARNING    |
+|   "messages":[{     | Collection [messages]      | Optional (0, N)                        |
+|     "msgCode":      | String                     | Required                               |
+|     "msgValues":[]  | Collection [String]        | Optional                               |
+|     "msgText":      | String                     | Optional                               |
+|     }]}             |                            |                                        |
+| "data":{            |                            | Optional (0,1)                         |
+|   "category":{      | Category item              | Required (1,1)                         |
+|     "id":           | String                     | Required                               |
+|     "name":         | String                     | Required                               |
+|     "parentId":     | String                     | Required                               |
+|     "description":  | String                     | Optional                               |
+|   }                 |                            |                                        |
+| }}                  |                            |                                        |
 
