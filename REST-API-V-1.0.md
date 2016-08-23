@@ -159,4 +159,12 @@ This operation is used to update parameters of a Category object/entity
 
 ## 2. Currency Operations
 
-### 1.1. GET Category Operation 
+### 2.1. GET Currency Operation 
+
+### 2.2. QUERY Currencies Operation 
+
+### 2.3. CREATE Currency Operation 
+
+### 2.4. DELETE Currency Operation 
+
+### 2.5. UPDATE Currency Operation 
