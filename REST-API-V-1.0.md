@@ -9,7 +9,7 @@ This operation is used to retrieve the details of a Category object/entity
 
 | Operation Name | Verb  | Uri               |
 |:-------------- |:------| ------------------|
-| getCategory    | GET   | /categories/<id>  |
+| getCategory    | GET   | /categories/\<id\>  |
 
 #### 1.1.2. GET Category Operation Response Parameters
 
