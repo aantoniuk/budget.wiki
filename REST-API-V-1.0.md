@@ -94,7 +94,7 @@ This operation is used to create new Category object/entity
 |   "category":{      | Category item              | Required (1,1)                         |
 |     "id":           | String                     | Required                               |
 |     "name":         | String                     | Required                               |
-|     "parentId":     | String                     | Required                               |
+|     "parentId":     | String                     | Optional                               |
 |     "description":  | String                     | Optional                               |
 |   }                 |                            |                                        |
 | }}                  |                            |                                        |
