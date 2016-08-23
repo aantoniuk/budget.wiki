@@ -9,7 +9,7 @@ This operation is used to retrieve the details of a Category object/entity
 
 | Operation Name | Verb  | Uri               |
 |:-------------- |:------| ------------------|
-| getCategory    | GET   | /categories/\<id\>  |
+| getCategory    | GET   | /categories/\<id\>|
 
 #### 1.1.2. GET Category Operation Response Parameters
 
@@ -106,7 +106,7 @@ This operation is used to delete existed Category object/entity
 
 | Operation Name    | Verb    | Uri               |
 |:------------------|:--------| ------------------|
-| deleteCategory    | DELETE  | /categories/<id>  |
+| deleteCategory    | DELETE  | /categories/\<id\>|
 
 #### 1.4.2. DELETE Category Operation Response Parameters
 
@@ -135,7 +135,7 @@ This operation is used to update parameters of a Category object/entity
 
 | Operation Name | Verb  | Uri               |
 |:-------------- |:------| ------------------|
-| updateCategory | PUT   | /categories/<id>  |
+| updateCategory | PUT   | /categories/\<id\>|
 
 #### 1.5.2. UPDATE Category Operation Response Parameters
 
