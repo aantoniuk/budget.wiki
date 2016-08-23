@@ -4,14 +4,14 @@
 
 ### 1.1. GET Category Operation 
 
-1.1.1. GET Category Operation Request
+#### 1.1.1. GET Category Operation Request
 This operation is used to retrieve the details of a Category object/entity
 
 | Operation Name | Verb  | Uri               |
 |:-------------- |:------| ------------------|
 | getCategory    | GET   | /categories/<id> |
 
-1.1.2. GET Category Operation Response
+#### 1.1.2. GET Category Operation Response
 
 | Attribute           | Type                       | Notes                                  |
 |:--------------------|:---------------------------|:---------------------------------------|
@@ -27,7 +27,6 @@ This operation is used to retrieve the details of a Category object/entity
 |   "id":             | String                     | Required                               |
 |   "name":           | String                     | Required                               |
 |   "parentId":       | String                     | Required                               |
-|   "description":    | String                     | Optional                               |
 |   "description":    | String                     | Optional                               |
 | }]                  |                            |                                        |
 |}                    |                            |                                        |
