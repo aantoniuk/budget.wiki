@@ -161,6 +161,35 @@ This operation is used to update parameters of a Category object/entity
 
 ### 2.1. GET Currency Operation 
 
+#### 2.1.1. GET Currency Operation Request
+This operation is used to retrieve the details of a Currency object/entity
+
+| Operation Name | Verb  | Uri               |
+|:-------------- |:------| ------------------|
+| getCurrency    | GET   | /Currencies/\<id\>|
+
+#### 2.1.2. GET Currency Operation Response Parameters
+
+| Attribute           | Type                       | Notes                                  |
+|:--------------------|:---------------------------|:---------------------------------------|
+| "status":{          | String                     | Required                               |
+|   "reqStatus":      | String                     | Required: SUCCESS, ERROR or WARNING    |
+|   "messages":[{     | Collection [messages]      | Optional (0, N)                        |
+|     "msgCode":      | String                     | Required                               |
+|     "msgValues":[]  | Collection [String]        | Optional                               |
+|     "msgText":      | String                     | Optional                               |
+|     }]}             |                            |                                        |
+| "data":{            |                            | Optional (0,1)                         |
+|   "currency":{      | Currency item              | Required (1,1)                         |
+|     "id":           | String                     | Required                               |
+|     "name":         | String                     | Required                               |
+|     "abbr":         | String                     | Required                               |
+|     "flagId":       | String                     | Required                               |
+|  }                  |                            |                                        |
+| }}                  |                            |                                        |
+
+### 2.1. GET Currency Operation 
+
 ### 2.2. QUERY Currencies Operation 
 
 ### 2.3. CREATE Currency Operation 
